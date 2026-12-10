@@ -1,0 +1,108 @@
+cff-version: 1.2.0
+message: >-
+  If you use brainconnx, please cite it using the metadata in this file,
+  and also cite the TAPAS rDCM papers listed under references.
+type: software
+title: brainconnx
+abstract: >-
+  brainconnx estimates whole-brain effective connectivity with regression
+  dynamic causal modelling and scores its split-half reliability
+  (brainconnx-estimate, MATLAB), then runs reliability-aware group statistics
+  and machine learning on the exported connectivity matrices
+  (brainconnx-analyze, Python).
+authors:
+  - family-names: Bedford
+    given-names: Peter
+    orcid: "https://orcid.org/0009-0003-8810-4372"
+  - family-names: Diaconescu
+    given-names: Andreea
+    orcid: "https://orcid.org/0000-0002-3633-9757"
+version: 0.1.0
+date-released: "2026-12-10"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/Cognemo-lab/rdcm-reliability"
+keywords:
+  - effective connectivity
+  - regression DCM
+  - fMRI
+  - reliability
+  - machine learning
+references:
+  - type: article
+    title: Regression DCM for fMRI
+    authors:
+      - family-names: Frässle
+        given-names: Stefan
+      - family-names: Lomakina
+        given-names: Ekaterina I.
+      - family-names: Razi
+        given-names: Adeel
+      - family-names: Friston
+        given-names: Karl J.
+      - family-names: Buhmann
+        given-names: Joachim M.
+      - family-names: Stephan
+        given-names: Klaas E.
+    journal: NeuroImage
+    volume: 155
+    start: 406
+    end: 421
+    year: 2017
+    doi: 10.1016/j.neuroimage.2017.02.090
+  - type: article
+    title: A generative model of whole-brain effective connectivity
+    authors:
+      - family-names: Frässle
+        given-names: Stefan
+      - family-names: Lomakina
+        given-names: Ekaterina I.
+      - family-names: Kasper
+        given-names: Lars
+      - family-names: Manjaly
+        given-names: Zina M.
+      - family-names: Leff
+        given-names: Alex
+      - family-names: Pruessmann
+        given-names: Klaas P.
+      - family-names: Buhmann
+        given-names: Joachim M.
+      - family-names: Stephan
+        given-names: Klaas E.
+    journal: NeuroImage
+    volume: 179
+    start: 505
+    end: 529
+    year: 2018
+    doi: 10.1016/j.neuroimage.2018.05.058
+  - type: article
+    title: Regression dynamic causal modeling for resting-state fMRI
+    authors:
+      - family-names: Frässle
+        given-names: Stefan
+      - family-names: Harrison
+        given-names: Samuel J.
+      - family-names: Heinzle
+        given-names: Jakob
+      - family-names: Clementz
+        given-names: Brett A.
+      - family-names: Tamminga
+        given-names: Carol A.
+      - family-names: Sweeney
+        given-names: John A.
+      - family-names: Gershon
+        given-names: Elliot S.
+      - family-names: Keshavan
+        given-names: Matcheri S.
+      - family-names: Pearlson
+        given-names: Godfrey D.
+      - family-names: Powers
+        given-names: Albert
+      - family-names: Stephan
+        given-names: Klaas E.
+    journal: Human Brain Mapping
+    volume: 42
+    issue: 7
+    start: 2159
+    end: 2180
+    year: 2021
+    doi: 10.1002/hbm.25357

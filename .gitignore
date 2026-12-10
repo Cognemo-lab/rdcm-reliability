@@ -1,0 +1,23 @@
+# Your local parameter files (they hold your own paths): copy them from the templates
+set_params.m
+set_params_pipeline.m
+
+# Pipeline output folders (the default is bcx-output; rdcm-output is the name before 0.1)
+bcx-output*/
+rdcm-output*/
+
+# Analysis results: pass a results_root outside the repository; this is a safety net
+results/
+brainconnx-analyze/results/
+
+# Python (brainconnx-analyze); uv.lock is committed
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+dist/
+
+# MATLAB autosave, macOS
+*.asv
+.DS_Store
